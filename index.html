@@ -404,7 +404,15 @@ html
 .info-paiement {padding:18px; border-radius:14px; background:#fff8ee; border:1px solid #dfc8a7; text-align:left; font-size:15px; line-height:1.55;}
 .info-paiement strong {display:block; margin-bottom:8px;}
 .info-paiement p {margin:8px 0 0;}
-/*================
+
+/* Masquer les jours des mois précédent et suivant */
+.flatpickr-day.prevMonthDay,
+.flatpickr-day.nextMonthDay {
+    visibility: hidden !important;
+    pointer-events: none !important;
+}
+      
+      /*================
     FIN DU CSS 
     =================*/
     
